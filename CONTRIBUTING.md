@@ -11,7 +11,7 @@ document and instructions if you have not signed yet. You sign by replying on th
 request with the exact phrase the check gives you.
 
 **You keep full ownership and copyright of your contribution.** The CLA is a license
-grant to Phazur Labs LLC, not an assignment away from you. You remain free to use,
+grant to Phazur Labs, not an assignment away from you. You remain free to use,
 license, and sell your own work however you like.
 
 Also sign off your commits to certify you have the right to submit them:
@@ -31,7 +31,7 @@ git commit -s -m "your message"
 - **New source files need an SPDX header** matching the repository's license, e.g.
   `// SPDX-License-Identifier: Apache-2.0`.
 - **Do not modify `LICENSE`, `NOTICE`, or `TRADEMARKS.md`** in a pull request. Those are
-  maintained by Phazur Labs LLC, and a CI check will fail the build if they drift.
+  maintained by Phazur Labs, and a CI check will fail the build if they drift.
 
 ## Security
 
